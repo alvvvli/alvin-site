@@ -122,9 +122,5 @@
 <span>ISO 9001 QMS</span>
 </div>
 
-<div class="hero-contact">
-<a href="mailto:alkanmuri17@gmail.com">alkanmuri17@gmail.com</a>
-</div>
-
 </div>
 </div>
