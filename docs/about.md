@@ -99,27 +99,22 @@
 
 <p><strong>I'm Alvin.</strong></p>
 
-<p>I work at the intersection of systems engineering, industrial automation, and transport infrastructure.</p>
+<p>My work focuses on the intersection of systems engineering, industrial automation, and transport infrastructure.</p>
 
 <p>My approach connects system-level architecture with operational reality—from aerospace and rail networks to robotic manufacturing systems. I use simulation, data analytics, and model-based engineering methods to understand system behaviour, identify constraints, and improve reliability.</p>
 
 <p>Engineering systems that are not only technically sound, but operationally dependable.</p>
 
+
 <div class="badge-cluster">
-<span>CEVA Logistics</span>
-<span>GE Vernova</span>
-<span>FAA AT-SA</span>
-<span>InnoTrans</span>
-<span>ILA Berlin</span>
-<span>Singapore Airshow</span>
-<span>UC Berkeley</span>
-<span>National University of Singapore</span>
-<span>Wageningen University & Research</span>
-<span>University of Copenhagen</span>
-<span>Digital Twins</span>
-<span>Siemens Tecnomatix</span>
-<span>Python & SQL</span>
-<span>ISO 9001 QMS</span>
+  <span>UC Berkeley</span>
+  <span>National University of Singapore</span>
+  <span>GE Vernova</span>
+  <span>CEVA Logistics</span>
+  <span>Systems Engineering</span>
+  <span>Digital Twins</span>
+  <span>Siemens Tecnomatix</span>
+  <span>Python &amp; SQL</span>
 </div>
 
 </div>
