@@ -9,7 +9,6 @@
 </div>
 
 An interactive collection of engineering simulations, analytical tools, and technical demonstrations exploring aerospace, transportation, and industrial systems. These projects illustrate approaches to systems integration, reliability analysis, operational optimization, and verification through applied modelling and scenario-based experimentation.
-
 ## Explore:
 - [Twin-Lane Kitting](ckit.md) — Reliability & Design Simulation
 - [ULR Procedure Scheduler](a350sim.md) — a logic-driven flight procedure simulator
